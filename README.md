@@ -9,5 +9,5 @@
 ## Запуск
 ```powershell
 python -m pip install numpy matplotlib
-python -B -X utf8 -m src.analysis
+python -m src.analysis
 ```
