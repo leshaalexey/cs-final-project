@@ -21,27 +21,6 @@ def average(numbers):
     return sum(numbers) / len(numbers)
 
 
-def average_by_group(days, column):
-    groups = {}
-    for day in days:
-        group = day[column]
-        if group not in groups:
-            groups[group] = []
-        groups[group].append(day["temp_max"])
-
-    averages = {}
-    for group in groups:
-        averages[group] = average(groups[group])
-    return averages
-
-
-def average_range(days):
-    differences = []
-    for day in days:
-        difference = day["temp_max"] - day["temp_min"]
-        differences.append(difference)
-    return average(differences)
-
 
 def make_answers(days, temp_max, by_month, by_weather):
     warmest = days[0]["weather"]
