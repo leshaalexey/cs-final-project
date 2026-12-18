@@ -1,6 +1,6 @@
 # Погода в Сиэтле в 2012–2015 годах
 
-Автор проекта — `Алексей Лавриненко`, группа - `ММ-7`. 
+Автор проекта — `Алексей Лавриненко`, группа — `ММ-7`. 
 
 Исходный файл — [data/source.csv](data/source.csv), набор из 1 461 ежедневного наблюдения за погодой. [Seattle Daily Weather, Vega Datasets](https://vega.github.io/vega-datasets/datasets/seattle_weather/)
 
